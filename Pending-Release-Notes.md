@@ -1,4 +1,4 @@
-## New AWS Resources
+## New AWS Cloud Resources
 
 ## Improvements
 
