@@ -14,6 +14,6 @@
 - Cloud front distribution
 - Virtual MFA Audit
 ## Improvements
-- Origin path attribute in Cloud front distribution resource
+- Added the origin path attribute in Cloud front distribution resource
 ## Bug Fixes
 -
