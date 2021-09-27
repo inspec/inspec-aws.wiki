@@ -9,10 +9,18 @@
 - EC2 VPN Gateway Route Propagation
 - EC2 Volume Attachment
 - OIDC Provider
-- Traffic mirror filter
+- Traffic Mirror Filter
 - Traffic Mirror Session
-- Cloud front distribution
+- Cloudfront Distribution
 - Virtual MFA Audit
+- Service Role Deletion Status
+- S3 Bucket Objects (plural)
+- VPN Connection Route
+- EC2 Network Insights Analysis
+- EC2 Internet Gateway
+- EC2 Network Insights Path
+- EC2 Network Interface
+- EC2 Network Interface Attachment
 ## Improvements
 - Added the origin path attribute in Cloud front distribution resource
 ## Bug Fixes
