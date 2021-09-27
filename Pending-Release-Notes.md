@@ -24,4 +24,4 @@
 ## Improvements
 - Added the origin path attribute in Cloud front distribution resource
 ## Bug Fixes
--
+- Dynamodb tables fails when we have large number of dynamodb tables that requires pagination.
