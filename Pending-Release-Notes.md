@@ -1,27 +1,17 @@
 ## New AWS Cloud Resources
-- RDS Snapshot 
-- Transit Gateway Multicast Domain Association
-- Transit Gateway Multicast Domain
-- Transit Gateway Group Member
-- Transit Gateway Connect
-- Transit Gateway Multicast Group Source
-- EC2 VPC Peering Connection
-- EC2 VPN Gateway Route Propagation
-- EC2 Volume Attachment
-- OIDC Provider
-- Traffic Mirror Filter
-- Traffic Mirror Session
-- Cloudfront Distribution
-- Virtual MFA Audit
-- Service Role Deletion Status
-- S3 Bucket Objects (plural)
-- VPN Connection Route
-- EC2 Network Insights Analysis
-- EC2 Internet Gateway
-- EC2 Network Insights Path
-- EC2 Network Interface
-- EC2 Network Interface Attachment
+- [EC2 Prefix List](https://github.com/inspec/inspec-aws/pull/538)
+- [Network Manager Global Network](https://github.com/inspec/inspec-aws/pull/539)
+- [CloudFormation Stack Set](https://github.com/inspec/inspec-aws/pull/655)
+- [API Gateway Authorizer](https://github.com/inspec/inspec-aws/pull/641)
+- [API Gateway Base Path Mapping](https://github.com/inspec/inspec-aws/pull/643)
+- [API Gateway Client Certificate](https://github.com/inspec/inspec-aws/pull/642)
+- [API Gateway Account](https://github.com/inspec/inspec-aws/pull/639)
+- [API Gateway API Key](https://github.com/inspec/inspec-aws/pull/640)
+- [CloudFront Origin Access Identities](https://github.com/inspec/inspec-aws/pull/645)
 ## Improvements
-- Added the origin path attribute in Cloud front distribution resource
+- [Added inline policy names in IAM resource pack](https://github.com/inspec/inspec-aws/pull/621)
+- [ELB new attributes added to existing resource ELB pack](https://github.com/inspec/inspec-aws/pull/623)
+- [Added tag attribute in KMS key resource pack](https://github.com/inspec/inspec-aws/pull/522)
+- [Changed an attribute in cloudfront resource pack](https://github.com/inspec/inspec-aws/pull/648)
 ## Bug Fixes
-- Dynamodb tables fails when we have large number of dynamodb tables that requires pagination.
+- [Fixed typo error in aws_ec2_instances resource pack](https://github.com/inspec/inspec-aws/pull/649)
