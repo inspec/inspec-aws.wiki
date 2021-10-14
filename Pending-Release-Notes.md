@@ -14,4 +14,4 @@
 - [Added tag attribute in KMS key resource pack](https://github.com/inspec/inspec-aws/pull/522)
 - [Changed an attribute in cloudfront resource pack](https://github.com/inspec/inspec-aws/pull/648)
 ## Bug Fixes
-- [Fixed typo error in aws_ec2_instances resource pack](https://github.com/inspec/inspec-aws/pull/649)
+- [Fixed a typo in aws_ec2_instances resource pack](https://github.com/inspec/inspec-aws/pull/649)
