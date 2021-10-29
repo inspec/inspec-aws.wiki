@@ -9,5 +9,10 @@
 - [Cloudwatch Dashboard](https://github.com/inspec/inspec-aws/pull/658)
 - [IAM Server Certificates](https://github.com/inspec/inspec-aws/pull/511)
 - [Traffic Mirror Target](https://github.com/inspec/inspec-aws/pull/500)
+- [Client VPN Target Network Association](https://github.com/inspec/inspec-aws/pull/746)
+- [Client VPN Authorisation Rules](https://github.com/inspec/inspec-aws/pull/717)
+- [Client VPN Endpoint](https://github.com/inspec/inspec-aws/pull/715)
+- [Cloudwatch Anomaly Detector](https://github.com/inspec/inspec-aws/pull/675)
+- [Signer Signing Profile](https://github.com/inspec/inspec-aws/pull/670)
 ## Improvements
 - [Removed duplicate resource](https://github.com/inspec/inspec-aws/pull/697)
