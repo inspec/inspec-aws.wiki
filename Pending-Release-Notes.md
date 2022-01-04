@@ -1,6 +1,23 @@
 ## New AWS Cloud Resources
--
+- [RDS DB Proxy](https://github.com/inspec/inspec-aws/pull/771)
+- [RDS DB Proxy Endpoint](https://github.com/inspec/inspec-aws/pull/772)
+- [RDS DB Security Group](https://github.com/inspec/inspec-aws/pull/782)
+- [RDS Event Subscription](https://github.com/inspec/inspec-aws/pull/781)
+- [RDS Global Cluster](https://github.com/inspec/inspec-aws/pull/780)
+- [Signer Profile Permission](https://github.com/inspec/inspec-aws/pull/777)
+- [Lambda Version](https://github.com/inspec/inspec-aws/pull/774)
+- [RDS DB Proxy Target Group](https://github.com/inspec/inspec-aws/pull/773)
+- [CloudFormation Template](https://github.com/inspec/inspec-aws/pull/770)
+- [S3 Bucket Policy](https://github.com/inspec/inspec-aws/pull/783)
+- [Waf Rule](https://github.com/inspec/inspec-aws/pull/802)
+- [Waf Byte Match Set](https://github.com/inspec/inspec-aws/pull/803)
+- [Waf Xss Match Support](https://github.com/inspec/inspec-aws/pull/807)
+- [Waf Sql Injection Match Set](https://github.com/inspec/inspec-aws/pull/806)
+- [Waf Size Constraint Set](https://github.com/inspec/inspec-aws/pull/805)
+- [Waf IP Set](https://github.com/inspec/inspec-aws/pull/804)
+- [SSM Maintainance Window](https://github.com/inspec/inspec-aws/pull/798)
+- [Hosted Zone All Record Issue Fix](https://github.com/inspec/inspec-aws/pull/811)
+- [Waf Web Acl](https://github.com/inspec/inspec-aws/pull/808)
 ## Improvements
--
-## Bug Fixes
--
+- [Ruby 2.7 gems support](https://github.com/inspec/inspec-aws/pull/816)
+- [EBS Volume extended attributes visibility](https://github.com/inspec/inspec-aws/pull/768)
